@@ -14,7 +14,8 @@ I also gave repository access to my mento/ my lecturers who was assisting me, so
 
 By structuring the project this way, I showed the professionalism expected of a software engineer ensuring that every step was visible and open to real time feedback, while also helping me spot errors, monitor my progress, and improve my proficiency with GitHub.
 
-Once the new repository was created and linked to my local MSYS2 environment, I structured it as follows:
+Once the new repository was created and linked to my local MSYS2 environment, I structured it as follows:                                                       
+
 Digital_Comm/
 │   ├── src/
 │   ├── include/
