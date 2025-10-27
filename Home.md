@@ -16,10 +16,12 @@ By structuring the project this way, I showed the professionalism expected of a 
 
 Once the new repository was created and linked to my local MSYS2 environment, I structured it as follows:                                                       
 
-Digital_Comm/
-│   ├── src/
-│   ├── include/
-│   └── bin/
-└── README.md
+1. Digital_Comm/
+1. │   ├── src/
+1. │   ├── include/
+1. │   └── bin/
+1. └── README.md
+1. ***
+
 
 This structure follows professional engineering practice — keeping source code, header files, and build outputs separate for clarity.
