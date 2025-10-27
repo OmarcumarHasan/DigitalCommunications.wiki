@@ -31,4 +31,7 @@ Digital comms/
 * │   └── rle.h
 * └── bin/
 
+This stage was all about moving from a single hardcoded file to a structured software build. I had to ensure each .c file compiled independently but could still link together successfully via the headers. The Make file now controls exactly what gets built and tested at each stage.
 
+Reflection: This step taught me the importance of linking, modularity, and build management. At first, having multiple rle.c files caused linking confusion, but splitting the roles between rle.c (library) and rle_main.c (test driver) solved it neatly.
+Now, I can test the RLE function separately before integrating it into the main workflow which is a standard professional practice in software engineering.
