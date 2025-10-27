@@ -25,3 +25,9 @@ Once the new repository was created and linked to my local MSYS2 environment, I 
 
 
 This structure follows professional engineering practice — keeping source code, header files, and build outputs separate for clarity.
+First Test Program
+
+To confirm that the environment and Git pipeline were working, I wrote a simple “Hello to Mark from Omar” program in C and committed it to the repository.
+
+Then i made a make file in order to execute and store the .exe file in my bin directory
+
