@@ -7,3 +7,11 @@ For my Output i Observed:
 * Original: AAAABBCCDAA
 * Compressed: A4B2C2D1A2
 * Stage 2 complete – core algorithm verified.
+
+From my Understanding: This confirmed that the fundamental RLE logic worked as expected, The program reads sequentially through the string.
+Consecutive identical characters are counted.
+When a new character appears, it prints the previous character and count.
+The counter resets after every change.
+This exercise also demonstrated the basic lossless compression principle — removing redundancy while preserving all data.
+
+
