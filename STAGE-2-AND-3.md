@@ -14,4 +14,21 @@ When a new character appears, it prints the previous character and count.
 The counter resets after every change.
 This exercise also demonstrated the basic lossless compression principle — removing redundancy while preserving all data.
 
+Stage 3 Objective:After confirming that the core RLE logic worked, I moved on to reorganising the project into multiple C files to make it easier to maintain, test, and later extend for Huffman Encoding in CA2.
+The goal was to separate each responsibility into its own module and ensure everything could be built and linked correctly using my Makefile with targets 01, 02, and 03.
+Repository Structure:
+Digital comms/
+* ├── src/
+* │   ├── sample.c
+* │   ├── main.c
+* │   ├── input.c
+* │   ├── analysis.c
+* │   ├── rle.c
+* │   └── rle_main.c
+* ├── include/
+* │   ├── input.h
+* │   ├── analysis.h
+* │   └── rle.h
+* └── bin/
+
 
