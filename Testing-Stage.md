@@ -3,7 +3,7 @@ To ensure every input option worked correctly, I tested the program in four dist
 
 1.Default (Hardcoded Input)
 When no arguments are given, the program automatically uses the built-in test string "AAAABBCCDAA"
-bash: ../bin/main.exe
+* bash: ../bin/main.exe
 1. This verified that the program always has a fallback input and can run independently.
 
 2.Command-Line Input
