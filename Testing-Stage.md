@@ -13,5 +13,5 @@ I tested passing a text string directly as a command-line argument
 
 3.File Input
 I then tested reading from an external text file:
-bash: ../bin/main.exe input.txt.
+* bash: ../bin/main.exe input.txt.
 3. The read_file_input() function successfully opened the file, read the data into a buffer, and passed it into the compression module.
