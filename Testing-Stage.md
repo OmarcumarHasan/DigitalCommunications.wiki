@@ -1,5 +1,6 @@
 Testing Scenarios: 
 To ensure every input option worked correctly, I tested the program in four distinct ways:
+
 1.Default (Hardcoded Input)
 When no arguments are given, the program automatically uses the built-in test string "AAAABBCCDAA"
 bash: ../bin/main.exe
